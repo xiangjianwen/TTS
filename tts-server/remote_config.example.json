@@ -1,0 +1,10 @@
+{
+  "host": "0.0.0.0",
+  "port": 8766,
+  "token": "change-me",
+  "jpeg_quality": 60,
+  "max_width": 1600,
+  "fps_limit": 15,
+  "show_tray_icon": true,
+  "log_level": "INFO"
+}

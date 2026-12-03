@@ -1,0 +1,54 @@
+# ---------- 通用 ----------
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ---------- 构建产物 ----------
+build/
+.gradle/
+.kotlin/
+.cxx/
+.idea/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+*.aar
+# 构建必需的依赖包需保留
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/libs/*.jar
+dist/
+*.exe
+*.spec.bak
+__pycache__/
+*.py[cod]
+
+# ---------- Android 本地配置 ----------
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pepk
+
+# ---------- 运行时数据与私有配置（禁止提交） ----------
+config.json
+remote_config.json
+webdav_secret.json
+client_settings.json
+usage.json
+usage_*.json
+quiz_state.json
+*.db
+!tts-server/quiz.db
+bookmarks.xbel
+publish/version.json
+
+# ---------- 保持示例配置可提交 ----------
+!config.example.json
+!remote_config.example.json
+!webdav_secret.example.json

@@ -1,0 +1,23 @@
+{
+  "host": "0.0.0.0",
+  "port": 8765,
+  "token": "change-me",
+  "voice": "",
+  "rate": 0,
+  "volume": 100,
+  "max_text_length": 5000,
+  "log_level": "INFO",
+  "show_popup": true,
+  "show_tray_icon": true,
+  "show_tray_tip": false,
+  "upload_dir": "",
+  "max_file_mb": 50,
+  "rc_enabled": true,
+  "rc_jpeg_quality": 60,
+  "rc_max_width": 1600,
+  "rc_fps_limit": 15,
+  "update_enabled": false,
+  "update_auto_install": true,
+  "update_remote_dir": "TtsServer",
+  "update_check_interval": 1800
+}

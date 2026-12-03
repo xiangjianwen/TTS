@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.TtsServer" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#1a6dd6</item>
+        <item name="colorPrimaryVariant">#1457a8</item>
+        <item name="colorOnPrimary">#ffffff</item>
+    </style>
+
+    <!-- 电视端：无标题栏、隐藏系统栏 -->
+    <style name="Theme.TtsServer.Fullscreen" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1a6dd6</item>
+        <item name="colorPrimaryVariant">#1457a8</item>
+        <item name="colorOnPrimary">#ffffff</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">#0b1220</item>
+        <item name="android:navigationBarColor">#0b1220</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="28">shortEdges</item>
+    </style>
+
+    <!-- 全屏弹题 -->
+    <style name="Theme.TtsServer.Quiz" parent="Theme.TtsServer.Fullscreen">
+        <item name="android:windowBackground">#0b1220</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
